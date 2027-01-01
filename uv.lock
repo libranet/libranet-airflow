@@ -111,16 +111,16 @@ wheels = [
 
 [[package]]
 name = "apache-airflow-client"
-version = "3.4.0"
+version = "3.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dateutil" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c5/7e/d8fc5e394aa9f66824af59541ff7808f3d3b9d64e8375982ea874dd6c019/apache_airflow_client-3.4.0.tar.gz", hash = "sha256:9b77972c7c2d58be21cc9ff364f487804fd1cd5f377426cd48aecb39524ebc9e", size = 344028, upload-time = "2026-11-12T13:21:31.259Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b9/ef/664e2a53c5a14f276a3cafb2a7ac4a473f55fa24d272eb84aec2cafcb483/apache_airflow_client-3.4.1.tar.gz", hash = "sha256:6f0e238ad6fcb563dfc1cd008eaff4e7d48bb7cd313d9986789df46ea824429c", size = 346856, upload-time = "2026-12-17T15:25:53.469Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/db/4f/e65dd689a703dc8bd40b03e9554445017ec5f4f9a13fedc770997c376dfe/apache_airflow_client-3.4.0-py3-none-any.whl", hash = "sha256:d592eaaf6f919f196e90ca3189c5d14a88975cc5985e495347a7b7bdec87cb2c", size = 680736, upload-time = "2026-11-12T13:21:29.525Z" },
+    { url = "https://files.pythonhosted.org/packages/85/7a/1a955e89bf660007372b7263abdcef761d03dd073b5fe25719d13c340265/apache_airflow_client-3.4.1-py3-none-any.whl", hash = "sha256:41c4ba4779fd4ce90fa5ecdd302c3f5c8aaa0056968ac8b88749149e3f501a85", size = 684665, upload-time = "2026-12-17T15:25:51.372Z" },
 ]
 
 [[package]]
